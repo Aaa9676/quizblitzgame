@@ -1,3 +1,5 @@
+Note from Aaa9676: this entire project was my attempt at using vibecoding with Claude to make an online game. don't take this too seriously the security system in this is probably really easy to break
+
 np,# React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
