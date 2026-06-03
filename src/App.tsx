@@ -997,9 +997,9 @@ function ResultsScreen({ gameState, role, playerId, setScreen }) {
           </div>
         ))}
       </div>
-      <button className="btn primary" style={{ padding: "14px 32px" }} onClick={() => {
+      <button className="btn primary" style={{ padding: "14px 32px" }} onClick={async () => {
         setScreen("home");
-        try { deleteKey(`lobby:${gameState.lobbyId}`, true); } catch {}
+        try { await deleteKey(`lobby:${gameState.lobbyId}`, true); } catch {}
       }}>
         Back to Home
       </button>
